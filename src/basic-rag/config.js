@@ -9,7 +9,7 @@ export const DOCS_DIR = new URL("./docs/", import.meta.url);
 export const OLLAMA_URL = process.env.OLLAMA_URL ?? "http://localhost:11434";
 export const EMBED_MODEL = "nomic-embed-text";
 export const VECTOR_SIZE = 768; // nomic-embed-text output size
-export const CHAT_MODEL = "llama3.2";
+export const CHAT_MODEL = "qwen2.5-coder";
 
 export const qdrant = new QdrantClient({
   url: process.env.QDRANT_HOST,

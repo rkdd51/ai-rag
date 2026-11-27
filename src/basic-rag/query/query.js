@@ -6,7 +6,7 @@ import { generateAnswer } from "./generateAnswer.js";
 
 const TOP_K = 2;
 
-const SCORE_THRESHOLD = 0.65;
+const SCORE_THRESHOLD = 0.6;
 
 const query = process.argv.slice(2).join(" ") || "When was Elon born?";
 
